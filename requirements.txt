@@ -1,0 +1,8 @@
+streamlit
+transformers
+torch
+sentence-transformers
+faiss-cpu
+pymupdf
+python-dotenv
+ibm-watson-machine-learning
